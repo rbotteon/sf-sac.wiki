@@ -14,16 +14,24 @@
 ### Home
 
 - Map tiles: https://services.arcgisonline.com/
-- Routes: https://map.skitourenguru.ch/Switzerland_Routes.tms?x=536&y=362&z=10 application/vnd.mapbox-vector-tile
+
 
 #### Switzerland
 
 - Map tiles [WMTS geo.admin.ch](https://www.geo.admin.ch/de/wmts-verfuegbare-dienste-und-daten)
+- Routes: https://map.skitourenguru.ch/Switzerland_Routes.tms?x=536&y=362&z=10 application/vnd.mapbox-vector-tile
 - Slope classes: https://map.skitourenguru.ch/AP_SG_SACM5.tms?x=34352&y=23193&z=16
 - A lot of different API used for overlay maps 
 
 #### Eastern Alps (incl. Bavaria und South Tyrol)
+
+- Map tile: https://map.skitourenguru.ch/AP_SG_TOPO_MINI.tms?x=273&y=180&z=9
+- Routes: map.skitourenguru.ch/Austria_Routes.tms
+
 #### France
+- Map tile: https://map.skitourenguru.ch/AP_SG_TOPO_MINI.tms?x=273&y=180&z=9
+- Routes: map.skitourenguru.ch//France_Routes.tms
+
 #### Northwest-Italy
 #### Northeast-Italy
 
