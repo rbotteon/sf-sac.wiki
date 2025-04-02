@@ -40,7 +40,7 @@
 - Map tile: https://map.skitourenguru.ch/AP_SG_TOPO_MINI.tms?x=135&y=90&z=8
 - Routes: map.skitourenguru.ch//ItalyEast_Routes.tms
 
-### DeepSeek skitourenguru techstack analysis guesses
+## DeepSeek skitourenguru techstack analysis guesses
 
 Analyzing [Skitourenguru.ch](https://www.skitourenguru.ch), here's a breakdown of the likely technologies used to build the web application:
 
