@@ -11,3 +11,10 @@
 - no information about technologies used
 - an app using flutter should be in progress [future](https://info.skitourenguru.ch/index.php/future)
 
+### Home
+
+- Map tiles from https://services.arcgisonline.com/
+
+#### Switzerland
+
+- Map tiles from [WMTS geo.admin.ch](https://www.geo.admin.ch/de/wmts-verfuegbare-dienste-und-daten)
