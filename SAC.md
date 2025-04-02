@@ -30,9 +30,13 @@
 
 #### France
 - Map tile: https://map.skitourenguru.ch/AP_SG_TOPO_MINI.tms?x=273&y=180&z=9
-- Routes: map.skitourenguru.ch//France_Routes.tms
+- Routes: map.skitourenguru.ch/France_Routes.tms
 
 #### Northwest-Italy
-#### Northeast-Italy
+- Map tile: https://map.skitourenguru.ch/AP_SG_TOPO_MINI.tms?x=135&y=90&z=8
+- Routes: map.skitourenguru.ch/ItalyWest_Routes.tms
 
+#### Northeast-Italy
+- Map tile: https://map.skitourenguru.ch/AP_SG_TOPO_MINI.tms?x=135&y=90&z=8
+- Routes: map.skitourenguru.ch//ItalyEast_Routes.tms
 
