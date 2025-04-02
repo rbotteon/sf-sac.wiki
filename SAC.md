@@ -18,3 +18,10 @@
 #### Switzerland
 
 - Map tiles from [WMTS geo.admin.ch](https://www.geo.admin.ch/de/wmts-verfuegbare-dienste-und-daten)
+
+#### Eastern Alps (incl. Bavaria und South Tyrol)
+#### France
+#### Northwest-Italy
+#### Northeast-Italy
+
+
